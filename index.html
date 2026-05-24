@@ -2,1188 +2,1552 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>知らないと損する、体と医療の本当の話 — 松崎進 講演会</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>フライパンで作る しっとりサラダチキン講座 | お母さんが変わると、家族が変わる</title>
+<meta name="description" content="低温調理器なし、フライパンだけでOK。沖縄のお母さんへ届ける、健康改善のためのサラダチキン講座。" />
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700;800;900&display=swap" rel="stylesheet">
+
 <style>
-  :root{
-    --bg:        #FAF6F0;
-    --bg-soft:   #F2EAD9;
-    --bg-card:   #ffffff;
-    --peach:     #F1DDC6;
-    --peach-deep:#E4C9AE;
-    --sage:      #7A8A5E;
-    --sage-deep: #556043;
-    --sage-soft: #DCE0CC;
-    --ink:       #3A352F;
-    --ink-soft:  #6B645B;
-    --line:      #E6DECF;
-    --gold:      #B79468;
-    --rose:      #C77E6A;
-    --serif: "Shippori Mincho","Noto Serif JP", serif;
-    --sans:  "Zen Kaku Gothic New","Noto Sans JP", sans-serif;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  html,body{background:var(--bg); color:var(--ink); font-family:var(--sans); -webkit-font-smoothing:antialiased; line-height:1.8;}
-  body{overflow-x:hidden;}
-  img{display:block; max-width:100%;}
-  .wrap{max-width:1080px; margin:0 auto; padding:0 28px;}
-  .narrow{max-width:840px; margin:0 auto; padding:0 28px;}
+/* ============================================================
+   フライパンで作る しっとりサラダチキン講座 — LP
+   ============================================================ */
 
-  /* ---------- TOP STRIP ---------- */
-  .topstrip{
-    background:var(--ink);
-    color:#F5EFE5;
-    font-family:var(--serif);
-    text-align:center;
-    padding:10px 16px;
-    font-size:13px;
-    letter-spacing:.18em;
-  }
-  .topstrip .dot{color:var(--peach-deep); margin:0 .8em;}
+:root {
+  --green: #2E7D52;
+  --green-deep: #1F5C3C;
+  --green-leaf: #6FA571;
+  --green-soft: #EAF5EB;
+  --green-mist: #F4FAF3;
+  --yellow: #FFD84D;
+  --yellow-soft: #FFF3B8;
+  --yellow-deep: #E5B913;
+  --orange: #E97831;
+  --orange-soft: #FBE4D3;
+  --cream: #FFFDF7;
+  --cream-darker: #FAF4E4;
+  --paper: #FFFEFA;
+  --ink: #2A2723;
+  --ink-soft: #5C544A;
+  --ink-mute: #8A8276;
+  --line: #E8E2D0;
 
-  /* ---------- HERO ---------- */
-  .hero{
-    position:relative;
-    background:var(--bg);
-    padding:64px 0 0;
-    overflow:hidden;
-  }
-  .hero-inner{
-    max-width:1240px; margin:0 auto;
-    display:grid; grid-template-columns: 1.05fr 1fr;
-    gap:0 56px;
-    align-items:center;
-    padding:0 40px;
-  }
-  .eyebrow{
-    display:inline-flex; align-items:center; gap:14px;
-    font-family:var(--serif);
-    font-size:14px; letter-spacing:.3em;
-    color:var(--sage-deep);
-    margin-bottom:28px;
-  }
-  .eyebrow::before{
-    content:""; width:42px; height:1px; background:var(--sage-deep);
-  }
-  .hero h1{
-    font-family:var(--serif);
-    font-weight:600;
-    font-size: clamp(38px, 5.4vw, 64px);
-    line-height:1.32;
-    letter-spacing:.02em;
-    color:var(--ink);
-    margin-bottom:28px;
-  }
-  .hero h1 .mark{
-    background: linear-gradient(transparent 62%, var(--peach) 62%, var(--peach) 92%, transparent 92%);
-    padding: 0 .05em;
-  }
-  .hero h1 .small{ font-size:.62em; display:block; color:var(--sage-deep); letter-spacing:.06em; margin-bottom:.3em;}
-  .hero .lede{
-    font-family:var(--serif);
-    font-size:17px; line-height:2.1; color:var(--ink-soft);
-    margin-bottom:36px; max-width:30em;
-  }
-  .hero .meta{
-    display:flex; gap:14px 28px; flex-wrap:wrap;
-    padding:18px 24px;
-    border:1px solid var(--line);
-    border-radius:4px;
-    background:rgba(255,255,255,.45);
-    font-family:var(--serif);
-    font-size:14.5px;
-  }
-  .hero .meta .k{ color:var(--sage-deep); margin-right:10px; letter-spacing:.14em;}
-  .hero .meta .v{ color:var(--ink);}
-  .hero .meta .row{ display:flex; align-items:baseline;}
+  --shadow-sm: 0 2px 6px rgba(60,50,30,.06);
+  --shadow-md: 0 8px 24px rgba(60,50,30,.08), 0 2px 4px rgba(60,50,30,.04);
+  --shadow-lg: 0 18px 40px rgba(60,50,30,.12), 0 4px 10px rgba(60,50,30,.06);
+  --shadow-card: 0 12px 28px rgba(46,125,82,.10), 0 2px 6px rgba(46,125,82,.06);
 
-  .hero-img{
-    position:relative;
-    aspect-ratio: 4/5;
-    border-radius:2px;
-    overflow:hidden;
-    box-shadow: 0 30px 60px -30px rgba(80,60,30,.25);
-  }
-  .hero-img img{
-    width:100%; height:100%; object-fit:cover; object-position: 60% center;
-  }
-  .hero-img::after{
-    content:""; position:absolute; inset:0;
-    box-shadow: inset 0 -120px 80px -80px rgba(250,246,240,.7);
-    pointer-events:none;
-  }
+  --radius-sm: 10px;
+  --radius: 18px;
+  --radius-lg: 28px;
+  --radius-xl: 36px;
 
-  .hero-tag{
-    position:absolute; top:30px; right:-40px;
-    transform: rotate(8deg);
-    background:var(--sage); color:#fff;
-    font-family:var(--serif);
-    padding:18px 70px;
-    font-size:14px; letter-spacing:.32em;
-    box-shadow: 0 12px 30px -10px rgba(85,96,67,.4);
-  }
+  --w: 480px;
+}
 
-  .badge-circle{
-    position:absolute; bottom:-32px; left:-32px;
-    width:130px; height:130px; border-radius:50%;
-    background:var(--peach);
-    display:grid; place-items:center;
-    transform: rotate(-12deg);
-    font-family:var(--serif); color:var(--ink);
-    text-align:center; line-height:1.5; font-size:13.5px;
-    letter-spacing:.05em;
-    box-shadow: 0 10px 24px -10px rgba(180,140,90,.35);
-  }
-  .badge-circle b{font-size:18px; display:block; color:var(--sage-deep); font-weight:600;}
+* { box-sizing: border-box; }
 
-  .hero-date{
-    display:flex; align-items:center; gap: 28px;
-    margin: 40px 0 0;
-    padding: 26px 32px;
-    background: #fff;
-    border:1px solid var(--line);
-    border-radius:4px;
-    box-shadow: 0 20px 40px -28px rgba(80,60,30,.18);
-    position:relative;
-    flex-wrap:wrap;
-  }
-  .hero-date::before{
-    content:""; position:absolute; top:-1px; left:-1px;
-    width:36px; height:36px;
-    border-top:2px solid var(--sage); border-left:2px solid var(--sage);
-  }
-  .hero-date::after{
-    content:""; position:absolute; bottom:-1px; right:-1px;
-    width:36px; height:36px;
-    border-bottom:2px solid var(--sage); border-right:2px solid var(--sage);
-  }
-  .hero-date .divider{ width:1px; background:var(--line); align-self:stretch;}
-  .hero-date .label{
-    font-family:var(--serif); color:var(--sage-deep);
-    letter-spacing:.4em; font-size:12px;
-    display:block; margin-bottom:8px;
-  }
-  .hero-date .big{
-    font-family:var(--serif); font-weight:700;
-    font-size: clamp(40px, 4.6vw, 58px);
-    line-height:1; color:var(--ink); letter-spacing:.02em;
-    display:flex; align-items:baseline; gap:4px;
-    white-space:nowrap;
-  }
-  .hero-date .big .day{ color:var(--rose); font-size:.7em; vertical-align:baseline; font-weight:700;}
-  .hero-date .big .dow{
-    font-size:.28em; color:var(--ink-soft); margin-left:10px;
-    letter-spacing:.16em; font-weight:600;
-  }
-  .hero-date .time-big{
-    font-family:var(--serif); font-weight:700;
-    font-size: clamp(34px, 3.8vw, 48px);
-    line-height:1; color:var(--ink); letter-spacing:.02em;
-    white-space:nowrap;
-  }
-  .hero-date .time-big .dash{ color:var(--peach-deep); margin: 0 .12em; font-weight:500;}
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", sans-serif;
+  font-weight: 400;
+  color: var(--ink);
+  background: #EFE8D4;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
 
-  /* Hero deco lines */
-  .deco-leaf{ position:absolute; pointer-events:none; opacity:.7; }
+.outer {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 10%, rgba(234,245,235,.6), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 90% 80%, rgba(255,243,184,.4), transparent 60%),
+    linear-gradient(180deg, #F4EFDD 0%, #EDE5CD 100%);
+  display: flex;
+  justify-content: center;
+}
 
-  /* ---------- INTRO BAND ---------- */
-  .intro-band{
-    text-align:center;
-    padding: 120px 24px 80px;
-    position:relative;
-  }
-  .intro-band .vline{
-    width:1px; height:80px; background:var(--sage); margin:0 auto 36px;
-  }
-  .intro-band h2{
-    font-family:var(--serif); font-weight:500;
-    font-size: clamp(24px, 3vw, 32px);
-    line-height:1.9; letter-spacing:.06em;
-    color:var(--ink);
-  }
-  .intro-band .em{
-    color:var(--sage-deep); font-weight:600;
-    border-bottom:2px solid var(--peach-deep);
-    padding-bottom:2px;
-  }
-  .intro-band p.sub{
-    font-family:var(--serif);
-    color:var(--ink-soft); font-size:16px; line-height:2.1;
-    margin-top:36px;
-  }
+.page {
+  width: 100%;
+  max-width: var(--w);
+  background: var(--cream);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 60px rgba(0,0,0,.10);
+}
 
-  /* ---------- CONCERNS ---------- */
-  .concerns{
-    background:linear-gradient(180deg, var(--bg) 0%, #F7EFE2 100%);
-    padding: 100px 0 110px;
-    position:relative;
-  }
-  .section-head{ text-align:center; margin-bottom:60px;}
-  .section-kicker{
-    font-family:var(--serif); letter-spacing:.4em; font-size:12px;
-    color:var(--sage-deep); margin-bottom:14px;
-  }
-  .section-title{
-    font-family:var(--serif); font-weight:600;
-    font-size: clamp(26px, 3.2vw, 36px);
-    color:var(--ink); letter-spacing:.04em;
-  }
-  .section-title .accent{ color:var(--rose);}
+/* -------- typography -------- */
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: .25em;
+  color: var(--green);
+  font-weight: 700;
+}
 
-  .concerns-grid{
-    display:grid; grid-template-columns: repeat(3, 1fr); gap:32px;
-    max-width:1080px; margin:0 auto; padding:0 28px;
-  }
-  .concerns-image{
-    max-width:1180px; margin:0 auto; padding:0 28px;
-  }
-  .concerns-image img{
-    width:100%; height:auto; display:block;
-  }
-  .concern{
-    text-align:center;
-  }
-  .concern .circle{
-    width: 86%; aspect-ratio:1/1;
-    margin:0 auto 28px;
-    background:var(--peach);
-    border-radius:50%;
-    display:grid; place-items:center;
-    position:relative;
-    box-shadow: inset 0 -20px 40px -20px rgba(180,140,90,.18);
-  }
-  .concern .circle svg{ width:46%; height:46%; color:var(--sage-deep);}
-  .concern h3{
-    font-family:var(--serif); font-weight:600;
-    font-size: 20px; line-height:1.7; color:var(--ink);
-    letter-spacing:.02em;
-  }
-  .concern h3 .q{ color:var(--rose); margin-left:4px;}
+.section-title {
+  font-family: "Noto Serif JP", serif;
+  font-weight: 800;
+  font-size: 26px;
+  line-height: 1.45;
+  letter-spacing: .03em;
+  color: var(--ink);
+  margin: 0;
+  text-align: center;
+}
+.section-title .accent { color: var(--green); }
+.section-title .accent-orange { color: var(--orange); }
 
-  /* ---------- QUOTE / TURNING POINT ---------- */
-  .turning{
-    padding: 130px 0 120px;
-    text-align:center;
-    background:var(--bg);
-    position:relative;
-  }
-  .turning .quote-mark{
-    font-family:var(--serif); font-size:120px; line-height:.6;
-    color:var(--peach-deep); display:block; margin-bottom:30px;
-  }
-  .turning h2{
-    font-family:var(--serif); font-weight:500;
-    font-size: clamp(22px, 2.8vw, 30px);
-    line-height:2.1; letter-spacing:.06em;
-    color:var(--ink);
-  }
-  .turning h2 b{
-    font-weight:700; color:var(--sage-deep);
-    background: linear-gradient(transparent 70%, rgba(241,221,198,.7) 70%);
-    padding: 0 .1em;
-  }
-  .turning .tags{
-    margin-top:48px;
-    display:flex; flex-wrap:wrap; justify-content:center; gap:10px;
-  }
-  .turning .tags span{
-    font-family:var(--serif);
-    border:1px solid var(--sage); color:var(--sage-deep);
-    padding:8px 18px; border-radius:999px;
-    font-size:13px; letter-spacing:.16em;
-    background:rgba(255,255,255,.5);
-  }
+.section-sub {
+  font-size: 13px;
+  letter-spacing: .2em;
+  color: var(--green);
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 12px;
+}
 
-  /* ---------- WHO ---------- */
-  .who{
-    background: var(--sage-deep);
-    color:#F5EFE5;
-    padding: 96px 0 90px;
-    text-align:center;
-    position:relative;
-  }
-  .who::before, .who::after{
-    content:""; position:absolute; left:50%; transform:translateX(-50%);
-    width:60px; height:1px; background:rgba(245,239,229,.4);
-  }
-  .who::before{ top:36px;}
-  .who::after{ bottom:36px;}
-  .who h2{
-    font-family:var(--serif); font-weight:500;
-    font-size: clamp(22px, 2.6vw, 28px);
-    letter-spacing:.1em; line-height:2;
-  }
-  .who .roles{
-    margin: 36px 0 20px;
-    font-family:var(--serif);
-    letter-spacing:.4em; font-size:15px;
-    color: var(--peach);
-  }
-  .who .roles span{ margin: 0 .6em;}
-  .who p{
-    font-family:var(--serif); font-size:15px; line-height:2.1; opacity:.85;
-    max-width:36em; margin: 0 auto;
-  }
+.lead {
+  font-size: 15px;
+  line-height: 1.95;
+  color: var(--ink-soft);
+}
 
-  /* ---------- EVENT DETAIL CARD ---------- */
-  .details{
-    padding: 120px 0;
-    background:var(--bg);
-  }
-  .details-card{
-    max-width:960px; margin:0 auto;
-    background: #fff;
-    border:1px solid var(--line);
-    box-shadow: 0 30px 80px -50px rgba(80,60,30,.25);
-    padding: 56px 60px;
-    position:relative;
-  }
-  .details-card .corner{
-    position:absolute; width:36px; height:36px;
-  }
-  .details-card .corner.tl{ top:14px; left:14px; border-top:1px solid var(--sage); border-left:1px solid var(--sage);}
-  .details-card .corner.tr{ top:14px; right:14px; border-top:1px solid var(--sage); border-right:1px solid var(--sage);}
-  .details-card .corner.bl{ bottom:14px; left:14px; border-bottom:1px solid var(--sage); border-left:1px solid var(--sage);}
-  .details-card .corner.br{ bottom:14px; right:14px; border-bottom:1px solid var(--sage); border-right:1px solid var(--sage);}
+/* -------- HERO -------- */
+.hero {
+  position: relative;
+  padding: 22px 22px 28px;
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--cream) 80%);
+  overflow: hidden;
+}
 
-  .details-card .label{
-    text-align:center;
-    font-family:var(--serif);
-    letter-spacing:.5em; color:var(--sage-deep);
-    font-size:13px; margin-bottom:8px;
-  }
-  .details-card h2{
-    text-align:center;
-    font-family:var(--serif); font-weight:600;
-    font-size: 30px; letter-spacing:.04em;
-    margin-bottom:36px;
-  }
+.hero-leaf-tl { position: absolute; top: -16px; left: -30px; width: 110px; opacity: .9; transform: rotate(-10deg); z-index: 1; }
+.hero-leaf-tr { position: absolute; top: -26px; right: -34px; width: 160px; opacity: .9; transform: rotate(15deg); z-index: 1; }
+.hero-hibiscus { position: absolute; top: 100px; right: -22px; width: 92px; transform: rotate(8deg); z-index: 2; }
+.hero-wave-mark { position: absolute; top: 180px; left: -10px; width: 96px; opacity: .8; z-index: 1; transform: rotate(-6deg); }
 
-  .detail-row{
-    display:grid; grid-template-columns: 140px 1fr; gap:0 30px;
-    padding: 22px 0;
-    border-bottom:1px dashed var(--line);
-    align-items:center;
-  }
-  .detail-row:last-child{ border-bottom:none;}
-  .detail-row .k{
-    font-family:var(--serif); color:var(--sage-deep);
-    letter-spacing:.24em; font-size:14px;
-  }
-  .detail-row .v{ font-family:var(--serif); font-size:24px; color:var(--ink); line-height:1.8;}
-  .detail-row .v .big{ font-size:24px; font-weight:600; color:var(--ink); letter-spacing:.02em;}
-  .detail-row .v .yen{ color:var(--rose); font-weight:600;}
-  .detail-row .v .note{ display:block; font-size:13px; color:var(--ink-soft); margin-top:4px;}
-  .map-link{
-    display:inline-flex; align-items:center; gap:6px;
-    margin-left:14px;
-    padding: 5px 14px 5px 10px;
-    background: var(--sage-soft);
-    color: var(--sage-deep);
-    border:1px solid var(--sage);
-    border-radius: 999px;
-    font-family:var(--serif);
-    font-size: 13px; letter-spacing:.08em;
-    text-decoration:none;
-    transition: background .2s ease;
-    white-space:nowrap;
-  }
-  .map-link:hover{ background: var(--sage); color:#F5EFE5;}
-  .map-link svg{ width:14px; height:14px;}
+.hero-badge {
+  position: absolute;
+  top: 22px; left: 14px;
+  width: 104px; height: 104px;
+  background: var(--cream);
+  border: 2px solid var(--green);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  text-align: center;
+  font-size: 10.5px;
+  line-height: 1.55;
+  font-weight: 700;
+  color: var(--green-deep);
+  box-shadow: 0 4px 12px rgba(46,125,82,.15);
+  z-index: 4;
+  letter-spacing: .02em;
+}
+.hero-badge .big {
+  display: block;
+  font-family: "Noto Serif JP", serif;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  color: var(--green);
+  margin-top: 2px;
+}
+.hero-badge::after {
+  content: "";
+  position: absolute; inset: 6px;
+  border-radius: 50%;
+  border: 1px dashed var(--green-leaf);
+  opacity: .6;
+}
 
-  /* ---------- SPEAKER ---------- */
-  .speaker{
-    background: #F1E6D3;
-    padding: 120px 0;
-    position:relative;
-    overflow:hidden;
-  }
-  .speaker::before{
-    content:""; position:absolute;
-    inset: 28px;
-    border: 1px solid rgba(122,138,94,.25);
-    pointer-events:none;
-  }
-  .speaker-inner{
-    max-width:1080px; margin:0 auto; padding:0 40px;
-    display:grid; grid-template-columns: 1fr 1.2fr;
-    gap: 60px;
-    align-items:center;
-    position:relative;
-  }
-  .speaker-photo{
-    position:relative;
-    aspect-ratio: 4/5;
-    overflow:hidden;
-    border-radius:2px;
-    box-shadow: 0 30px 60px -30px rgba(80,60,30,.4);
-  }
-  .speaker-photo img{ width:100%; height:100%; object-fit:cover; object-position: 30% center;}
-  .speaker-photo .frame{
-    position:absolute; inset:14px;
-    border:1px solid rgba(255,255,255,.5);
-    pointer-events:none;
-  }
-  .speaker-kicker{
-    font-family:var(--serif); letter-spacing:.5em; font-size:12px;
-    color:var(--sage-deep); margin-bottom:18px;
-  }
-  .speaker-name{
-    font-family:var(--serif); font-weight:600;
-    font-size: 56px; letter-spacing:.18em;
-    color:var(--ink); line-height:1.1;
-    margin-bottom:6px;
-  }
-  .speaker-name .small{ display:block; font-size:14px; letter-spacing:.4em; color:var(--sage-deep); margin-top:10px;}
-  .speaker-divider{
-    width:60px; height:1px; background:var(--sage-deep);
-    margin: 26px 0;
-  }
-  .speaker p{
-    font-family:var(--serif); font-size:16px; line-height:2.1;
-    color:var(--ink); max-width:32em;
-  }
-  .speaker .topics{
-    margin-top:32px;
-    display:grid; grid-template-columns: repeat(2, auto); gap:8px 18px;
-    justify-content:start;
-  }
-  .speaker .topics span{
-    font-family:var(--serif);
-    color:var(--sage-deep); font-size:13px; letter-spacing:.1em;
-  }
-  .speaker .topics span::before{
-    content:"—"; color:var(--peach-deep); margin-right:8px;
-  }
+.hero-headline {
+  margin: 140px 0 0;
+  text-align: center;
+  position: relative;
+  z-index: 3;
+}
+.hero-headline .pre {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "Noto Serif JP", serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--ink);
+  letter-spacing: .06em;
+}
+.hero-headline .pre::before,
+.hero-headline .pre::after {
+  content: "";
+  width: 14px; height: 20px;
+  display: inline-block;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 20'><g stroke='%23E5B913' stroke-width='2' stroke-linecap='round'><line x1='3' y1='4' x2='1' y2='2'/><line x1='7' y1='3' x2='7' y2='1'/><line x1='11' y1='4' x2='13' y2='2'/><line x1='3' y1='10' x2='1' y2='10'/><line x1='11' y1='10' x2='13' y2='10'/><line x1='3' y1='16' x2='1' y2='18'/><line x1='7' y1='17' x2='7' y2='19'/><line x1='11' y1='16' x2='13' y2='18'/></g></svg>") center/contain no-repeat;
+}
+.hero-headline .pre::after { transform: scaleX(-1); }
 
-  /* ---------- RECOMMEND ---------- */
-  .recommend{
-    padding: 120px 0;
-    background:var(--bg);
-  }
-  .recommend .lead{
-    text-align:center;
-    font-family:var(--serif); font-size:16px; color:var(--ink-soft);
-    margin-bottom:50px;
-  }
-  .checklist{
-    max-width:760px; margin:0 auto;
-    display:grid; gap:14px;
-  }
-  .checklist li{
-    list-style:none;
-    background:#fff;
-    border:1px solid var(--line);
-    padding: 22px 28px 22px 70px;
-    font-family:var(--serif); font-size:17px;
-    color:var(--ink);
-    position:relative;
-    letter-spacing:.04em;
-  }
-  .checklist li::before{
-    content:""; position:absolute;
-    left:24px; top:50%; transform:translateY(-50%);
-    width:26px; height:26px;
-    background:var(--sage);
-    border-radius:4px;
-  }
-  .checklist li::after{
-    content:""; position:absolute;
-    left:30px; top:calc(50% - 4px);
-    width:14px; height:7px;
-    border-left:2px solid #fff; border-bottom:2px solid #fff;
-    transform: rotate(-45deg);
-  }
-  .recommend .cta-line{
-    text-align:center;
-    margin-top:50px;
-    font-family:var(--serif); font-size:18px; color:var(--sage-deep);
-    letter-spacing:.1em;
-  }
+.hero-headline h1 {
+  margin: 6px 0 0;
+  font-family: "Noto Serif JP", serif;
+  font-weight: 800;
+  font-size: 30px;
+  line-height: 1.35;
+  letter-spacing: .04em;
+  color: var(--ink);
+}
+.hero-headline h1 .hl {
+  background: linear-gradient(transparent 60%, var(--yellow-soft) 60%);
+  padding: 0 4px;
+}
+.hero-headline h1 .accent { color: var(--green); }
 
-  /* ---------- PRICING ---------- */
-  .pricing{
-    padding: 120px 0;
-    background: linear-gradient(180deg, var(--bg) 0%, #F4E9D7 100%);
-  }
-  .pricing-grid{
-    max-width:1080px; margin:0 auto; padding:0 28px;
-    display:grid; grid-template-columns: repeat(3, 1fr); gap:24px;
-  }
-  .price-card{
-    background:#fff;
-    border:1px solid var(--line);
-    padding: 44px 32px 36px;
-    text-align:center;
-    position:relative;
-  }
-  .price-card.featured{
-    background: var(--sage-deep); color:#F5EFE5; border-color:var(--sage-deep);
-  }
-  .price-card.featured .yen, .price-card.featured .num, .price-card.featured .label{
-    color:#F5EFE5;
-  }
-  .price-card .label{
-    font-family:var(--serif); letter-spacing:.4em; font-size:12px;
-    color:var(--sage-deep); margin-bottom:8px;
-  }
-  .price-card .title{
-    font-family:var(--serif); font-weight:600;
-    font-size:22px; letter-spacing:.06em;
-    color: inherit;
-    margin-bottom:24px;
-  }
-  .price-card .amount{
-    font-family:var(--serif);
-    font-size:14px; color:var(--ink-soft);
-    margin-bottom:14px;
-  }
-  .price-card .num{
-    font-family:var(--serif); font-weight:600;
-    font-size:54px; color:var(--ink); letter-spacing:.02em;
-    line-height:1;
-  }
-  .price-card .yen{
-    font-size:18px; margin-left:4px; vertical-align:8px; color:var(--ink-soft);
-  }
-  .price-card .desc{
-    font-family:var(--serif); font-size:13px; line-height:1.9;
-    color:var(--ink-soft);
-    margin-top:18px;
-    border-top:1px dashed rgba(0,0,0,.1);
-    padding-top:16px;
-  }
-  .price-card.featured .desc{ color:rgba(245,239,229,.78); border-top-color:rgba(245,239,229,.2);}
+.hero-sub {
+  text-align: center;
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin: 14px 0 0;
+  letter-spacing: .04em;
+}
 
-  /* ---------- AFTER PARTY ---------- */
-  .afterparty{
-    background:var(--bg);
-    padding: 96px 0;
-    text-align:center;
-  }
-  .afterparty .kicker{ font-family:var(--serif); letter-spacing:.5em; font-size:12px; color:var(--sage-deep); margin-bottom:14px;}
-  .afterparty h3{ font-family:var(--serif); font-weight:500; font-size: clamp(22px,2.6vw,26px); color:var(--ink); letter-spacing:.08em; line-height:1.8;}
-  .afterparty .small{ display:block; font-size:14px; color:var(--ink-soft); margin-top:16px; letter-spacing:.16em;}
+.hero-keymsg {
+  margin: 24px 4px 0;
+  text-align: center;
+  position: relative;
+}
+.hero-keymsg .l1 {
+  font-family: "Noto Serif JP", serif;
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 1.55;
+  letter-spacing: .04em;
+  color: var(--ink);
+}
+.hero-keymsg .l1 .om { color: var(--orange); }
+.hero-keymsg .l2 {
+  font-family: "Noto Serif JP", serif;
+  font-weight: 800;
+  font-size: 21px;
+  line-height: 1.55;
+  letter-spacing: .04em;
+  color: var(--green-deep);
+  margin-top: 6px;
+}
+.hero-keymsg .underline-curve {
+  display: block;
+  width: 160px;
+  height: 10px;
+  margin: 6px auto 0;
+}
 
-  /* ---------- CLOSING ---------- */
-  .closing{
-    padding: 140px 0;
-    text-align:center;
-    background: #F1E6D3;
-    position:relative;
-  }
-  .closing h2{
-    font-family:var(--serif); font-weight:500;
-    font-size: clamp(26px, 3.6vw, 40px);
-    line-height:2; letter-spacing:.1em;
-    color:var(--ink);
-  }
-  .closing h2 b{
-    font-weight:700; color:var(--sage-deep);
-    background: linear-gradient(transparent 60%, var(--peach) 60%);
-    padding: 0 .15em;
-  }
+.hero-photo {
+  margin: 22px -8px 0;
+  position: relative;
+}
+.hero-photo img.plate {
+  width: 100%;
+  display: block;
+  border-radius: 16px;
+}
+.hero-photo .leaf-deco {
+  position: absolute;
+  width: 70px;
+  top: -10px; left: -10px;
+  opacity: .9;
+  transform: rotate(-25deg);
+}
 
-  /* ---------- CTA / CONTACT ---------- */
-  .contact{
-    background: var(--ink);
-    color:#F5EFE5;
-    padding: 110px 0 90px;
-    text-align:center;
-  }
-  .contact .kicker{ font-family:var(--serif); letter-spacing:.5em; font-size:12px; color:var(--peach); margin-bottom:14px;}
-  .contact h2{
-    font-family:var(--serif); font-weight:500;
-    font-size: clamp(24px, 3vw, 32px); letter-spacing:.1em;
-    margin-bottom:48px;
-  }
-  .cta-row{
-    display:flex; gap:20px; justify-content:center; flex-wrap:wrap;
-    max-width:760px; margin: 0 auto;
-  }
-  .cta-btn{
-    display:flex; align-items:center; gap:14px;
-    padding: 22px 40px;
-    font-family:var(--serif); font-size:18px; letter-spacing:.16em;
-    text-decoration:none;
-    border-radius:4px;
-    min-width:280px;
-    justify-content:center;
-    transition: transform .2s ease;
-  }
-  .cta-btn:hover{ transform: translateY(-2px);}
-  .cta-btn.line{ background:#06C755; color:#fff;}
-  .cta-btn.ig{
-    background: linear-gradient(135deg, #FEDA75 0%, #FA7E1E 25%, #D62976 50%, #962FBF 75%, #4F5BD5 100%);
-    color:#fff;
-  }
-  .cta-btn svg{ width:24px; height:24px;}
-  .contact .sub{
-    margin-top:32px;
-    font-family:var(--serif); font-size:14px; color:rgba(245,239,229,.7);
-    letter-spacing:.1em;
-  }
+.hero-highlight {
+  margin: 22px -4px 0;
+  background: var(--yellow-soft);
+  border-radius: 22px;
+  padding: 16px 14px 18px;
+  text-align: center;
+  position: relative;
+  box-shadow: inset 0 0 0 2px #FBE69E;
+}
+.hero-highlight .stamp {
+  display: inline-block;
+  background: var(--green);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+  letter-spacing: .06em;
+  margin-bottom: 8px;
+}
+.hero-highlight .t {
+  font-family: "Noto Serif JP", serif;
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.hero-highlight .t .yellow {
+  background: linear-gradient(transparent 55%, #FFEB91 55%);
+  padding: 0 3px;
+}
+.hero-highlight .t .ok {
+  color: var(--orange);
+  font-size: 26px;
+}
+.hero-highlight .note {
+  font-size: 12px;
+  color: var(--ink-soft);
+  margin-top: 10px;
+  letter-spacing: .02em;
+}
 
-  /* ---------- APPLY BUTTON (reusable) ---------- */
-  .apply-block{
-    text-align:center;
-    padding: 70px 24px;
-    background: var(--bg);
-  }
-  .apply-block.tinted{ background: #F4E9D7;}
-  .apply-block .kicker{
-    font-family:var(--serif); letter-spacing:.5em; font-size:12px;
-    color:var(--sage-deep); margin-bottom:14px;
-  }
-  .apply-block h3{
-    font-family:var(--serif); font-weight:600;
-    font-size: clamp(22px, 2.6vw, 28px);
-    color:var(--ink); letter-spacing:.06em; line-height:1.7;
-    margin-bottom:28px;
-  }
-  .apply-btn{
-    display:inline-flex; align-items:center; gap:16px;
-    padding: 22px 56px;
-    background: var(--sage-deep);
-    color:#F5EFE5;
-    text-decoration:none;
-    font-family:var(--serif); font-weight:600;
-    font-size: 18px; letter-spacing:.16em;
-    border-radius: 999px;
-    box-shadow: 0 16px 30px -16px rgba(85,96,67,.5);
-    transition: transform .2s ease, box-shadow .2s ease;
-    position:relative;
-  }
-  .apply-btn:hover{
-    transform: translateY(-2px);
-    box-shadow: 0 22px 36px -16px rgba(85,96,67,.55);
-  }
-  .apply-btn .arrow{
-    width:32px; height:32px; border-radius:50%;
-    background: var(--peach);
-    display:grid; place-items:center;
-    color:var(--sage-deep);
-  }
-  .apply-btn .arrow svg{ width:14px; height:14px;}
-  .apply-block .sub{
-    margin-top:20px;
-    font-family:var(--serif); font-size:13.5px;
-    color:var(--ink-soft); letter-spacing:.1em;
-  }
+.hero-cta {
+  display: grid;
+  gap: 12px;
+  margin: 22px 4px 0;
+}
 
-  .hero .apply-btn{ margin-top: 28px;}
+/* -------- buttons -------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: .08em;
+  padding: 16px 24px;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;
+  position: relative;
+}
+.btn:hover { transform: translateY(-1px); filter: brightness(1.04); }
+.btn:active { transform: translateY(1px); }
 
-  /* ---------- BADGE STRIP ---------- */
-  .kids-strip{
-    background: var(--peach);
-    padding: 40px 24px;
-    text-align:center;
-    font-family:var(--serif);
-    color:var(--ink);
-    display:flex; align-items:center; justify-content:center; gap:24px;
-    flex-wrap:wrap;
-  }
-  .kids-strip .icon{
-    width:72px; height:72px; border-radius:50%;
-    background:#fff; display:grid; place-items:center;
-    color:var(--sage-deep);
-  }
-  .kids-strip .icon svg{ width:42px; height:42px;}
-  .kids-strip .big{ font-size:26px; font-weight:600; letter-spacing:.1em;}
-  .kids-strip .small{ font-size:14px; color:var(--ink-soft); letter-spacing:.1em;}
+.btn-primary {
+  background: var(--green);
+  color: #fff;
+  box-shadow: 0 6px 14px rgba(46,125,82,.30), inset 0 -3px 0 rgba(0,0,0,.10);
+}
+.btn-primary .arr {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.18);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+.btn-secondary {
+  background: var(--yellow);
+  color: var(--ink);
+  box-shadow: 0 6px 14px rgba(255,216,77,.40), inset 0 -3px 0 rgba(0,0,0,.08);
+}
+.btn-block { width: 100%; }
 
-  /* ---------- FOOTER ---------- */
-  footer{
-    background:var(--ink);
-    color: rgba(245,239,229,.6);
-    padding: 36px 24px 50px;
-    text-align:center;
-    font-family:var(--serif);
-    font-size:12.5px;
-    line-height:2;
-    letter-spacing:.1em;
-    border-top:1px solid rgba(245,239,229,.1);
-  }
-  footer .name{ font-size:14px; color:#F5EFE5; letter-spacing:.3em; margin-bottom:8px;}
+/* -------- section base -------- */
+.section {
+  padding: 56px 22px;
+  position: relative;
+}
+.section-cream { background: var(--cream); }
+.section-mint  { background: var(--green-mist); }
+.section-grass { background: linear-gradient(180deg, var(--green-mist) 0%, var(--green-soft) 100%); }
 
-  /* ---------- RESPONSIVE ---------- */
-  @media (max-width: 1024px){
-    .hero-inner{ padding:0 28px; gap: 0 36px;}
-    .speaker-inner{ padding:0 28px; gap:40px;}
-    .speaker-name{ font-size:48px;}
-  }
+.divider-wave {
+  display: block;
+  width: 100%;
+  height: 36px;
+  background: url("naohp/08_波海/03.png") center/cover no-repeat;
+  opacity: .5;
+}
 
-  @media (max-width: 880px){
-    .topstrip{ font-size:11.5px; letter-spacing:.1em; padding:9px 12px;}
-    .topstrip .dot{ margin:0 .5em;}
+.section-head {
+  text-align: center;
+  margin-bottom: 32px;
+  position: relative;
+}
+.section-head .mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  letter-spacing: .22em;
+  font-weight: 700;
+  color: var(--green);
+}
+.section-head .mark::before,
+.section-head .mark::after {
+  content: "";
+  width: 22px; height: 1px;
+  background: var(--green-leaf);
+}
 
-    .hero{ padding-top:32px;}
-    .hero-inner{ grid-template-columns:1fr; gap:36px; padding:0 22px;}
-    .eyebrow{ font-size:11px; letter-spacing:.24em; margin-bottom:20px;}
-    .eyebrow::before{ width:28px;}
-    .hero h1{ font-size: clamp(28px, 7.5vw, 40px); line-height:1.45; margin-bottom:22px;}
-    .hero .lede{ font-size:15px; line-height:2; margin-bottom:28px;}
+/* -------- worries -------- */
+.worries-intro {
+  text-align: center;
+  font-size: 15px;
+  color: var(--ink-soft);
+  margin: 0 0 30px;
+  line-height: 2;
+}
+.worries-list {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.worry {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 16px 16px 16px 56px;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.6;
+}
+.worry::before {
+  content: "";
+  position: absolute;
+  left: 14px; top: 50%;
+  transform: translateY(-50%);
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  background: var(--green-soft);
+  box-shadow: inset 0 0 0 1.5px rgba(46,125,82,.25);
+}
+.worry::after {
+  content: "";
+  position: absolute;
+  left: 22px; top: 50%;
+  width: 14px; height: 14px;
+  margin-top: -7px;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'><path d='M3 5.5 Q 7 3 11 5.5' stroke='%232E7D52' stroke-width='1.5' fill='none' stroke-linecap='round'/><path d='M3 8.5 Q 7 11 11 8.5' stroke='%232E7D52' stroke-width='1.5' fill='none' stroke-linecap='round'/></svg>") center/contain no-repeat;
+}
 
-    .hero-tag{
-      top:18px; right:-28px;
-      padding:10px 36px; font-size:10.5px; letter-spacing:.22em;
-    }
-    .badge-circle{
-      width:88px; height:88px; font-size:11px;
-      bottom:-18px; left:-12px;
-    }
-    .badge-circle b{ font-size:14px;}
+.worries-closer {
+  margin-top: 28px;
+  text-align: center;
+  position: relative;
+  padding: 20px 14px;
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+.worries-closer .lead {
+  font-family: "Noto Serif JP", serif;
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--ink);
+  line-height: 1.7;
+}
+.worries-closer .lead .accent { color: var(--green); }
+.worries-closer .sub {
+  font-size: 13px;
+  color: var(--ink-mute);
+  margin-top: 6px;
+}
+.worries-closer .leaf-l {
+  position: absolute; left: -8px; bottom: -16px; width: 60px; transform: rotate(-15deg);
+}
+.worries-closer .leaf-r {
+  position: absolute; right: -8px; top: -18px; width: 60px; transform: rotate(20deg);
+}
 
-    .hero-date{
-      padding: 20px 22px;
-      gap: 18px;
-    }
-    .hero-date .label{ font-size:10.5px; letter-spacing:.28em; margin-bottom:6px;}
-    .hero-date .big{ font-size: clamp(34px, 9vw, 46px); gap:2px;}
-    .hero-date .big .day{ font-size:.7em;}
-    .hero-date .big .dow{ font-size:.3em; margin-left:6px;}
-    .hero-date .time-big{ font-size: clamp(26px, 7.5vw, 36px);}
-    .hero-date .divider{ display:none;}
+/* -------- offerings -------- */
+.offer-grid { display: grid; gap: 22px; }
 
-    .apply-btn{ padding: 18px 34px; font-size: 15.5px; letter-spacing:.1em; gap:12px;}
-    .apply-btn .arrow{ width:26px; height:26px;}
-    .apply-btn .arrow svg{ width:11px; height:11px;}
+.offer-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 26px 22px 22px;
+  box-shadow: var(--shadow-card);
+  position: relative;
+  overflow: hidden;
+}
+.offer-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 6px;
+  background: var(--green);
+}
+.offer-card.c2::before { background: var(--orange); }
+.offer-card.c3::before { background: var(--yellow); }
 
-    .intro-band{ padding: 80px 22px 60px;}
-    .intro-band .vline{ height:54px; margin-bottom:28px;}
-    .intro-band h2{ font-size: clamp(18px, 4.5vw, 22px); line-height:2; letter-spacing:.04em;}
-    .intro-band p.sub{ font-size:14px; line-height:2; margin-top:28px;}
+.offer-card .num {
+  position: absolute;
+  top: 18px; right: 18px;
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  font-family: "Noto Serif JP", serif;
+  font-weight: 800;
+  font-size: 26px;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 6px 14px rgba(46,125,82,.30);
+}
+.offer-card.c2 .num { background: var(--orange); box-shadow: 0 6px 14px rgba(233,120,49,.30); }
+.offer-card.c3 .num { background: var(--yellow); color: var(--ink); box-shadow: 0 6px 14px rgba(255,216,77,.40); }
 
-    .concerns{ padding: 70px 0 80px;}
-    .section-head{ margin-bottom:40px;}
-    .section-kicker{ font-size:11px; letter-spacing:.3em;}
-    .section-title{ font-size: clamp(20px, 5vw, 26px); line-height:1.5; padding:0 16px;}
-    .concerns-image{ padding:0 16px;}
+.offer-card .label {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--green);
+  letter-spacing: .2em;
+  background: var(--green-soft);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.offer-card.c2 .label { color: var(--orange); background: var(--orange-soft); }
+.offer-card.c3 .label { color: var(--yellow-deep); background: var(--yellow-soft); }
 
-    .turning{ padding: 80px 0 80px;}
-    .turning .quote-mark{ font-size:80px; margin-bottom:18px;}
-    .turning h2{ font-size: clamp(18px, 4.6vw, 22px); line-height:2; padding:0 24px;}
-    .turning .tags{ margin-top:32px; padding:0 24px;}
-    .turning .tags span{ padding:6px 14px; font-size:11.5px; letter-spacing:.12em;}
+.offer-card h3 {
+  font-family: "Noto Serif JP", serif;
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 1.5;
+  letter-spacing: .03em;
+  color: var(--ink);
+  margin: 10px 64px 14px 0;
+}
+.offer-card .desc {
+  font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 1.85;
+  margin-bottom: 16px;
+}
 
-    .who{ padding: 60px 22px 64px;}
-    .who::before, .who::after{ width:40px;}
-    .who::before{ top:20px;} .who::after{ bottom:20px;}
-    .who h2{ font-size: clamp(17px, 4.4vw, 22px); line-height:1.9; letter-spacing:.06em;}
-    .who .roles{ font-size:13px; letter-spacing:.24em; margin:24px 0 16px;}
-    .who p{ font-size:13.5px; line-height:2;}
+.offer-bullets {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 8px;
+}
+.offer-bullets li {
+  font-size: 14px;
+  color: var(--ink);
+  padding-left: 26px;
+  position: relative;
+  line-height: 1.7;
+}
+.offer-bullets li::before {
+  content: "";
+  position: absolute; left: 0; top: .55em;
+  width: 16px; height: 16px;
+  background: var(--green) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='white' d='M6.5 11.2 3.3 8l-1.1 1.1 4.3 4.3 8.6-8.6L14 3.7z'/></svg>") center/12px no-repeat;
+  border-radius: 50%;
+}
+.offer-card.c2 .offer-bullets li::before { background-color: var(--orange); }
+.offer-card.c3 .offer-bullets li::before { background-color: var(--yellow-deep); }
 
-    .details{ padding: 80px 0;}
-    .details-card{ padding:36px 20px; margin: 0 16px;}
-    .details-card .corner{ width:22px; height:22px;}
-    .details-card .label{ font-size:11px; letter-spacing:.3em;}
-    .details-card h2{ font-size:22px; margin-bottom:24px;}
-    .detail-row{ grid-template-columns:1fr; gap:6px; padding:18px 0;}
-    .detail-row .k{ font-size:11.5px; letter-spacing:.2em;}
-    .detail-row .v{ font-size:24px; line-height:1.7;}
-    .detail-row .v .big{ font-size:24px;}
-    .map-link{ margin-left:0; margin-top:6px; font-size:12px;}
+.offer-card .footer-stamp {
+  margin-top: 18px;
+  background: var(--green-soft);
+  color: var(--green-deep);
+  font-weight: 700;
+  font-size: 13px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  text-align: center;
+  letter-spacing: .04em;
+}
+.offer-card.c2 .footer-stamp { background: var(--orange-soft); color: #B65420; }
+.offer-card.c3 .footer-stamp { background: var(--yellow-soft); color: #8A6900; }
 
-    .apply-block{ padding: 56px 22px;}
-    .apply-block h3{ font-size: clamp(18px, 4.6vw, 22px); line-height:1.7; margin-bottom:24px;}
+.offer-card .vis {
+  margin: 8px -10px 16px;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.offer-card .vis img { width: 100%; display: block; }
 
-    .speaker{ padding: 80px 0;}
-    .speaker::before{ inset:18px;}
-    .speaker-inner{ grid-template-columns:1fr; gap:36px; padding:0 26px;}
-    .speaker-photo{ max-width:320px; margin:0 auto;}
-    .speaker-kicker{ font-size:11px; letter-spacing:.3em; text-align:center;}
-    .speaker-name{ font-size: clamp(34px, 8vw, 44px); text-align:center; letter-spacing:.14em;}
-    .speaker-name .small{ font-size:11px; letter-spacing:.28em;}
-    .speaker-divider{ margin: 20px auto;}
-    .speaker p{ font-size:14.5px; line-height:2; margin: 0 auto;}
-    .speaker .topics{ justify-content:center; margin-top:24px; font-size:12px; grid-template-columns: 1fr; text-align:center;}
-    .speaker .topics span{ font-size:12px;}
+.nutri-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-top: 16px;
+}
+.nutri-row .n {
+  background: #fff;
+  border: 1px solid var(--green-soft);
+  border-radius: 14px;
+  padding: 6px 4px 8px;
+  text-align: center;
+}
+.nutri-row .n img { width: 100%; aspect-ratio: 1; object-fit: contain; }
 
-    .recommend{ padding: 80px 0;}
-    .recommend .lead{ font-size:14px; margin-bottom:32px; padding:0 24px;}
-    .checklist{ padding: 0 20px;}
-    .checklist li{
-      padding: 16px 18px 16px 56px; font-size:14.5px; line-height:1.7;
-    }
-    .checklist li::before{ left:16px; width:22px; height:22px;}
-    .checklist li::after{ left:21px; width:12px; height:6px;}
-    .recommend .cta-line{ font-size:15px; margin-top:36px;}
+/* -------- before/after -------- */
+.ba-grid { display: grid; gap: 18px; }
 
-    .pricing{ padding: 80px 0;}
-    .pricing-grid{ grid-template-columns:1fr; gap:18px;}
-    .price-card{ padding: 32px 26px 28px;}
-    .price-card .num{ font-size: 44px;}
+.ba-col {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 22px 20px;
+  box-shadow: var(--shadow-md);
+}
+.ba-col.before { background: #FFF6E6; border: 2px dashed #F0C977; }
+.ba-col.after  { background: linear-gradient(180deg, #fff 0%, var(--green-soft) 100%); border: 2px solid var(--green); }
 
-    .afterparty{ padding: 70px 22px;}
-    .afterparty h3{ font-size: clamp(18px, 4.6vw, 22px); line-height:1.8;}
+.ba-col .tag {
+  display: inline-block;
+  font-family: "Noto Serif JP", serif;
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: .1em;
+  padding: 6px 18px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.ba-col.before .tag { background: #F0C977; color: #5C4720; }
+.ba-col.after  .tag { background: var(--green); color: #fff; }
 
-    .closing{ padding: 90px 22px;}
-    .closing h2{ font-size: clamp(20px, 5vw, 26px); line-height:1.9;}
+.ba-col ul {
+  list-style: none; padding: 0; margin: 0;
+  display: grid; gap: 10px;
+}
+.ba-col li {
+  position: relative;
+  padding-left: 28px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+.ba-col.before li::before {
+  content: "×";
+  position: absolute; left: 4px; top: 0;
+  color: #C58A2C;
+  font-weight: 800; font-size: 18px;
+}
+.ba-col.after li::before {
+  content: "";
+  position: absolute; left: 0; top: .55em;
+  width: 16px; height: 16px; border-radius: 50%;
+  background: var(--green) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='white' d='M6.5 11.2 3.3 8l-1.1 1.1 4.3 4.3 8.6-8.6L14 3.7z'/></svg>") center/12px no-repeat;
+}
 
-    .kids-strip{ padding:30px 22px; gap:18px;}
-    .kids-strip .icon{ width:58px; height:58px;}
-    .kids-strip .icon svg{ width:32px; height:32px;}
-    .kids-strip .big{ font-size: 20px; letter-spacing:.06em;}
-    .kids-strip .small{ font-size:12.5px;}
+.ba-arrow {
+  text-align: center;
+  margin: -4px 0 -2px;
+  position: relative;
+  z-index: 2;
+}
+.ba-arrow .pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--yellow);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 13px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  box-shadow: 0 6px 14px rgba(255,216,77,.45);
+  letter-spacing: .08em;
+}
+.ba-arrow .pill::after {
+  content: "▼"; font-size: 10px; color: var(--green-deep);
+}
 
-    .contact{ padding: 80px 22px 70px;}
-    .contact h2{ font-size: clamp(20px, 5vw, 26px); margin-bottom:32px;}
-    .contact .apply-btn{ padding: 20px 40px !important; font-size:16px !important;}
-    .cta-row{ flex-direction:column; gap:14px; align-items:stretch; max-width:320px; margin:0 auto;}
-    .cta-btn{ min-width: 0; width:100%; padding:18px 24px; font-size:15px; letter-spacing:.1em;}
+/* -------- instructor -------- */
+.inst-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 24px 22px;
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
+}
+.inst-ribbon {
+  display: inline-block;
+  background: var(--green);
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 8px 30px;
+  border-radius: 999px;
+  letter-spacing: .2em;
+  margin-bottom: 12px;
+}
+.inst-photo {
+  width: 100%;
+  aspect-ratio: 4/3;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: linear-gradient(135deg, #F0F7EE 0%, #DCE9DA 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  font-size: 13px;
+  color: var(--green-deep);
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+.inst-photo img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+}
+.inst-name {
+  font-family: "Noto Serif JP", serif;
+  font-weight: 800;
+  font-size: 36px;
+  letter-spacing: .04em;
+  color: var(--ink);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+.inst-name img { width: 36px; height: auto; }
+.inst-roman {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: .4em;
+  color: var(--green);
+  font-weight: 700;
+  margin-top: 2px;
+}
+.inst-bio {
+  font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 2;
+  margin-top: 16px;
+}
+.inst-creds {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+.inst-creds .c {
+  background: var(--green-soft);
+  color: var(--green-deep);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 999px;
+  letter-spacing: .04em;
+}
 
-    footer{ padding: 28px 18px 36px; font-size:11.5px;}
-    footer .name{ font-size:13px;}
-  }
+/* -------- info -------- */
+.info-card {
+  border-radius: var(--radius-lg);
+  padding: 26px 22px;
+  box-shadow: var(--shadow-md);
+  border: 2px solid var(--green);
+  background:
+    radial-gradient(circle at 0 0, var(--green-soft) 0 28px, transparent 28px),
+    radial-gradient(circle at 100% 0, var(--green-soft) 0 28px, transparent 28px),
+    radial-gradient(circle at 0 100%, var(--green-soft) 0 28px, transparent 28px),
+    radial-gradient(circle at 100% 100%, var(--green-soft) 0 28px, transparent 28px),
+    #fff;
+}
+.info-banner {
+  text-align: center;
+  margin-bottom: 14px;
+}
+.info-banner .ribbon {
+  display: inline-block;
+  background: var(--green);
+  color: #fff;
+  font-family: "Noto Serif JP", serif;
+  font-weight: 800;
+  font-size: 16px;
+  letter-spacing: .35em;
+  padding: 8px 36px 8px 32px;
+  border-radius: 8px;
+  position: relative;
+}
+.info-banner .ribbon::before,
+.info-banner .ribbon::after {
+  content: "";
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 0; height: 0; border-style: solid;
+}
+.info-banner .ribbon::before {
+  left: -8px;
+  border-width: 17px 8px 17px 0;
+  border-color: transparent var(--green) transparent transparent;
+}
+.info-banner .ribbon::after {
+  right: -8px;
+  border-width: 17px 0 17px 8px;
+  border-color: transparent transparent transparent var(--green);
+}
 
-  @media (max-width: 420px){
-    .hero h1{ font-size: 26px; letter-spacing:0;}
-    .hero h1 br{ display:none;}
-    .badge-circle{ width:78px; height:78px; font-size:10px;}
-    .badge-circle b{ font-size:12px;}
-    .hero-tag{ font-size:10px; padding:9px 28px; right:-24px;}
-    .hero-date{ padding: 18px;}
-    .turning h2 br{ display:none;}
-    .apply-btn{ padding:16px 26px; font-size:14.5px; letter-spacing:.06em;}
-    .section-title{ font-size: 20px;}
-  }
+.info-table { display: grid; gap: 0; }
+.info-row {
+  display: grid;
+  grid-template-columns: 32px 70px 1fr;
+  align-items: center;
+  padding: 14px 4px;
+  border-bottom: 1px dashed var(--green-soft);
+  gap: 10px;
+}
+.info-row:last-child { border-bottom: none; }
+.info-row .ic { width: 28px; height: 28px; }
+.info-row .ic img { width: 100%; height: 100%; object-fit: contain; }
+.info-row .lbl {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--green-deep);
+  letter-spacing: .2em;
+}
+.info-row .val {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.info-row .val .pill {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+.info-note {
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--ink-mute);
+  text-align: center;
+  line-height: 1.7;
+}
+
+/* -------- final cta -------- */
+.final {
+  position: relative;
+  background: linear-gradient(180deg, var(--green-mist) 0%, #FFF7C8 65%, #FBE69E 100%);
+  padding: 60px 22px 80px;
+  overflow: hidden;
+  text-align: center;
+}
+.final .hibis-l {
+  position: absolute; left: 6px; top: 28px; width: 56px; transform: rotate(-14deg); z-index: 1;
+  filter: drop-shadow(0 3px 6px rgba(180,40,20,.20));
+}
+.final .hibis-r {
+  position: absolute; right: 6px; top: 18px; width: 66px; transform: rotate(18deg); z-index: 1;
+  filter: drop-shadow(0 3px 6px rgba(180,40,20,.20));
+}
+.final h2 {
+  font-family: "Noto Serif JP", serif;
+  font-weight: 800;
+  font-size: 26px;
+  line-height: 1.6;
+  color: var(--green-deep);
+  margin: 0 0 10px;
+  letter-spacing: .04em;
+  position: relative; z-index: 3;
+}
+.final p.sub {
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin: 0 0 26px;
+  position: relative; z-index: 3;
+  line-height: 2;
+}
+.final .cta-stack {
+  display: grid;
+  gap: 12px;
+  position: relative; z-index: 3;
+  max-width: 320px;
+  margin: 0 auto;
+}
+.final .quote {
+  margin: 32px auto 0;
+  font-family: "Noto Serif JP", serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--green-deep);
+  position: relative; z-index: 3;
+  letter-spacing: .1em;
+  max-width: 280px;
+  padding: 14px 18px;
+  background: rgba(255,255,255,.65);
+  border-radius: 16px;
+  backdrop-filter: blur(2px);
+  box-shadow: 0 6px 18px rgba(46,125,82,.10);
+}
+
+/* -------- footer -------- */
+.footer {
+  background: var(--green-deep);
+  color: #fff;
+  padding: 30px 22px 110px;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: .08em;
+  line-height: 1.9;
+}
+.footer .quote {
+  font-family: "Noto Serif JP", serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--yellow);
+  margin-bottom: 10px;
+}
+
+/* -------- sticky CTA -------- */
+.stickycta {
+  position: fixed;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 32px);
+  max-width: calc(var(--w) - 32px);
+  background: var(--green);
+  color: #fff;
+  border-radius: 999px;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: .04em;
+  box-shadow: 0 12px 28px rgba(46,125,82,.35), inset 0 -3px 0 rgba(0,0,0,.10);
+  z-index: 50;
+  cursor: pointer;
+  transition: transform .2s ease, opacity .25s ease;
+  border: none;
+}
+.stickycta.hidden { opacity: 0; pointer-events: none; transform: translate(-50%, 24px); }
+.stickycta:hover { transform: translateX(-50%) translateY(-2px); }
+.stickycta .ico {
+  width: 28px; height: 28px;
+  background: rgba(255,255,255,.18);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px;
+}
+.stickycta .ico-r { width: 22px; height: 22px; background: var(--yellow); color: var(--green-deep); }
+
+/* -------- modal -------- */
+.modal-bd {
+  position: fixed; inset: 0;
+  background: rgba(30,40,30,.5);
+  backdrop-filter: blur(4px);
+  z-index: 100;
+  display: flex; align-items: center; justify-content: center;
+  padding: 16px;
+  opacity: 0; pointer-events: none;
+  transition: opacity .25s ease;
+}
+.modal-bd.open { opacity: 1; pointer-events: all; }
+.modal {
+  width: 100%;
+  max-width: 440px;
+  background: var(--cream);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px 24px;
+  box-shadow: 0 30px 80px rgba(0,0,0,.30);
+  position: relative;
+  transform: translateY(20px) scale(.97);
+  transition: transform .25s ease;
+  max-height: 88vh;
+  overflow-y: auto;
+}
+.modal-bd.open .modal { transform: translateY(0) scale(1); }
+.modal-close {
+  position: absolute; top: 14px; right: 14px;
+  width: 36px; height: 36px; border-radius: 50%;
+  background: transparent; border: none;
+  font-size: 22px; cursor: pointer;
+  color: var(--ink-soft);
+  display: flex; align-items: center; justify-content: center;
+}
+.modal-close:hover { background: var(--green-soft); }
+.modal h3 {
+  font-family: "Noto Serif JP", serif;
+  font-weight: 800; font-size: 22px;
+  margin: 0 30px 4px 0;
+  color: var(--ink); letter-spacing: .03em;
+}
+.modal .sub { font-size: 13px; color: var(--ink-mute); margin: 0 0 18px; }
+
+.field { margin-bottom: 14px; }
+.field label {
+  display: block; font-size: 12px; font-weight: 700;
+  color: var(--green-deep); letter-spacing: .15em; margin-bottom: 6px;
+}
+.field input, .field textarea, .field select {
+  width: 100%;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 15px;
+  font-family: inherit;
+  background: #fff;
+  outline: none;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.field input:focus, .field textarea:focus, .field select:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgba(46,125,82,.10);
+}
+.field textarea { min-height: 88px; resize: vertical; }
+.field.error input, .field.error textarea { border-color: #D14545; box-shadow: 0 0 0 3px rgba(209,69,69,.10); }
+.field .err { font-size: 12px; color: #D14545; margin-top: 4px; }
+
+.thanks {
+  text-align: center;
+  padding: 16px 4px 8px;
+}
+.thanks .check {
+  width: 72px; height: 72px; margin: 0 auto 14px;
+  border-radius: 50%;
+  background: var(--green);
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 8px 20px rgba(46,125,82,.30);
+}
+.thanks .check::after {
+  content: ""; width: 30px; height: 16px;
+  border-left: 5px solid #fff; border-bottom: 5px solid #fff;
+  transform: rotate(-45deg); margin-top: -8px;
+}
+.thanks h3 { margin: 0 0 6px; text-align: center; }
+.thanks .lead { color: var(--ink-soft); font-size: 14px; }
+
+/* -------- scroll-reveal -------- */
+.reveal { transition: opacity .6s ease, transform .6s ease; }
+.reveal.pending { opacity: 0; transform: translateY(12px); }
+.reveal.in { opacity: 1; transform: translateY(0); }
+
+/* -------- responsive -------- */
+@media (min-width: 900px) {
+  .outer { padding: 24px 0; }
+}
 </style>
 </head>
 <body>
+<div class="outer">
+  <main class="page">
 
-  <!-- ============ TOP STRIP ============ -->
-  <div class="topstrip">
-    沖縄開催<span class="dot">・</span>2026.6.9 TUE<span class="dot">・</span>松崎 進 講演会
-  </div>
+    <!-- ═══════════════════════════════════════
+         HERO
+    ════════════════════════════════════════ -->
+    <section class="hero">
+      <img class="hero-leaf-tl" src="naohp/01_草葉/01.png" alt="" />
+      <img class="hero-leaf-tr" src="naohp/01_草葉/07.png" alt="" />
+      <img class="hero-hibiscus" src="naohp/02_花/02.png" alt="" />
+      <img class="hero-wave-mark" src="naohp/08_波海/02.png" alt="" />
 
-  <!-- ============ HERO ============ -->
-  <section class="hero" data-screen-label="01 Hero">
-    <div class="hero-inner">
-      <div>
-        <div class="eyebrow">SUSUMU MATSUZAKI / TALK EVENT</div>
-        <h1 style="font-weight: 700; max-width: 660px">
-          <span class="small" style="font-size: 20px">ちょっと聞いておくだけで</span>
-          <span class="mark">選択が、変わる。</span><br/>
-          知らないと損する、<br/>
-          体と医療の<span class="mark">本当の話</span>。
+      <div class="hero-badge">
+        <div>
+          子育て中の<br>お母さんへ
+          <span class="big">特別講座</span>
+        </div>
+      </div>
+
+      <div class="hero-headline">
+        <div class="pre">フライパンで作る</div>
+        <h1>
+          <span class="hl">しっとり</span><span class="accent">サラダチキン</span><br>講座
         </h1>
-        <p class="lede" style="font-size: 20px">
-          —— 病気になる前に、できること。<br/>
-          ママはもちろん、いろんな世代に、来てほしい。
-        </p>
+      </div>
 
-        <div class="hero-date">
-          <div>
-            <div class="label">開催日 ／ DATE</div>
-            <div class="big">6<span class="day" style="font-size: 60px; color: rgb(17, 17, 17)">/9</span><span class="dow">TUE</span></div>
-          </div>
-          <div class="divider"></div>
-          <div>
-            <div class="label">時間 ／ TIME</div>
-            <div class="time-big">11:00<span class="dash">–</span>14:00</div>
-          </div>
+      <p class="hero-sub">食から始まる、お母さんと家族の健康改善。</p>
+
+      <div class="hero-keymsg">
+        <div class="l1"><span class="om">お母さん</span>が変わると、<br>家族が変わる。</div>
+        <div class="l2">沖縄の食卓から、<br>健康寿命を延ばしたい。</div>
+        <svg class="underline-curve" viewBox="0 0 160 10" fill="none">
+          <path d="M2 6 Q 40 -2 80 6 T 158 6" stroke="#FFD84D" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="hero-photo">
+        <img class="plate" src="naohp/new_04_サラダチキン/01.png" alt="しっとりサラダチキン" />
+        <img class="leaf-deco" src="naohp/new_03_ハーブ葉/01.png" alt="" />
+      </div>
+
+      <div class="hero-highlight">
+        <div class="stamp">低温調理器なし！</div>
+        <div class="t">
+          <span class="yellow">フライパン</span>だけで<span class="ok">OK！</span><br>
+          しっとりサラダチキンが作れる
         </div>
+        <div class="note">特別な器具がなくても、今日のキッチンから始められます。</div>
+      </div>
 
-        <a href="https://forms.gle/ZhP5U9U6emMDtRoQ8" target="_blank" rel="noopener" class="apply-btn">
+      <div class="hero-cta">
+        <button class="btn btn-primary btn-block" onclick="scrollToId('offerings')">
+          <span>詳細を見る</span>
+          <span class="arr">→</span>
+        </button>
+        <button class="btn btn-secondary btn-block" onclick="openModal()">
           今すぐ申し込む
-          <span class="arrow">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-          </span>
-        </a>
+          <span style="font-size:12px">›</span>
+        </button>
+      </div>
+    </section>
+
+    <div class="divider-wave"></div>
+
+    <!-- ═══════════════════════════════════════
+         WORRIES
+    ════════════════════════════════════════ -->
+    <section class="section section-mint" id="worries">
+      <div class="section-head reveal">
+        <div class="mark">WORRIES</div>
+        <h2 class="section-title" style="margin-top:10px">
+          こんな<span class="accent">お悩み</span><br>ありませんか？
+        </h2>
       </div>
 
-      <div style="position:relative;">
-        <div class="hero-img">
-          <img src="assets/hero-family.png" alt="" />
+      <p class="worries-intro reveal">
+        お母さんは、本当によく頑張っています。<br>
+        だからこそ、ふと立ち止まる時間も必要です。
+      </p>
+
+      <ul class="worries-list">
+        <li class="worry reveal" style="transition-delay:0ms">家族の健康が気になるけれど、何から始めたらいいかわからない。</li>
+        <li class="worry reveal" style="transition-delay:60ms">毎日忙しくて、料理に時間をかけられない。</li>
+        <li class="worry reveal" style="transition-delay:120ms">うちのごはん、栄養バランスは大丈夫かな…と不安。</li>
+        <li class="worry reveal" style="transition-delay:180ms">「健康的な料理」ってなんだか難しそう。</li>
+        <li class="worry reveal" style="transition-delay:240ms">現代食ではミネラル不足になりがちと聞いて気になっている。</li>
+        <li class="worry reveal" style="transition-delay:300ms">ひとりで頑張りすぎて、誰かと話したくなる時がある。</li>
+      </ul>
+
+      <div class="worries-closer reveal">
+        <img class="leaf-l" src="naohp/01_草葉/04.png" alt="" />
+        <img class="leaf-r" src="naohp/01_草葉/03.png" alt="" />
+        <div class="lead">
+          ひとつでも当てはまったら、<br>
+          <span class="accent">きっと、この講座がお役に立てます。</span>
         </div>
-        <div class="hero-tag">FOR EVERY GENERATION</div>
-        <div class="badge-circle">
-          <div>
-            <b>お子様連れ</b>
-            OK！<br/>
-            お気軽にどうぞ♪
+        <div class="sub">頑張らなくていい。一緒に、ゆっくり始めましょう。</div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         OFFERINGS
+    ════════════════════════════════════════ -->
+    <section class="section section-cream" id="offerings">
+      <div class="section-head reveal">
+        <div class="mark">WHAT YOU GET</div>
+        <h2 class="section-title" style="margin-top:10px">
+          講座で<span class="accent">できること</span>
+        </h2>
+        <p class="lead" style="text-align:center;margin-top:14px;font-size:14px">
+          手と心と知識、3つの「持ち帰り」があります。
+        </p>
+      </div>
+
+      <div class="offer-grid">
+        <!-- CARD 1 -->
+        <article class="offer-card c1 reveal">
+          <div class="num">1</div>
+          <span class="label">仕込み実習</span>
+          <h3>実際に<br>サラダチキンを<br>仕込みます！</h3>
+          <div class="vis">
+            <img src="naohp/new_04_サラダチキン/02.png" alt="サラダチキン仕込み" />
+          </div>
+          <ul class="offer-bullets">
+            <li>お家に帰ってすぐ作れる、再現性の高いレシピ</li>
+            <li>はじめての方でも大丈夫。手順をやさしく丁寧に</li>
+            <li>材料はぜんぶこちらで準備。手ぶらでお越しください</li>
+            <li>講師が一人ひとりに寄り添いながらお伝えします</li>
+          </ul>
+          <div class="footer-stamp">当日その場で調理して、みんなで実食！</div>
+        </article>
+
+        <!-- CARD 2 -->
+        <article class="offer-card c2 reveal">
+          <div class="num">2</div>
+          <span class="label">栄養ミニ講座</span>
+          <h3>栄養・ミネラルの<br>ミニ講座</h3>
+          <p class="desc">
+            現代人に足りない栄養素と、毎日の食卓でできる、無理のない補い方を学びます。
+          </p>
+          <div class="nutri-row">
+            <div class="n"><img src="naohp/new_07_ミネラル栄養/01.png" alt="たんぱく質" /></div>
+            <div class="n"><img src="naohp/new_07_ミネラル栄養/02.png" alt="ミネラル" /></div>
+            <div class="n"><img src="naohp/new_07_ミネラル栄養/03.png" alt="ビタミン" /></div>
+            <div class="n"><img src="naohp/new_07_ミネラル栄養/04.png" alt="水分・塩分" /></div>
+          </div>
+          <ul class="offer-bullets" style="margin-top:14px">
+            <li>現代人に足りない栄養の話</li>
+            <li>ミネラル補給がなぜ大切なのか</li>
+            <li>家族の健康を守るための実践知識</li>
+          </ul>
+        </article>
+
+        <!-- CARD 3 -->
+        <article class="offer-card c3 reveal">
+          <div class="num">3</div>
+          <span class="label">コミュニティ</span>
+          <h3>同じ想いのお母さんと、<br>つながれる場所</h3>
+          <p class="desc">
+            ひとりで悩まなくていい。ぬくもりのある「居場所」が、ここにあります。
+          </p>
+          <ul class="offer-bullets">
+            <li>同じ想いのお母さんとゆるやかにつながれる</li>
+            <li>安心して本音を話せる、やさしい場所</li>
+            <li>講座後も情報交換や悩み相談ができる</li>
+          </ul>
+          <div class="footer-stamp">講座後もずっと、あなたの味方です。</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         BEFORE / AFTER
+    ════════════════════════════════════════ -->
+    <section class="section section-grass" id="ba">
+      <div class="section-head reveal">
+        <div class="mark">BEFORE &amp; AFTER</div>
+        <h2 class="section-title" style="margin-top:10px">
+          受講前と受講後で、<br>こんなに変わります
+        </h2>
+      </div>
+
+      <div class="ba-grid">
+        <div class="ba-col before reveal">
+          <span class="tag">Before</span>
+          <ul>
+            <li>健康料理って、難しそう…</li>
+            <li>低温調理器など特別な器具が必要そう</li>
+            <li>気がつくと栄養が偏ってしまう</li>
+            <li>家族の食事を、ひとりで抱え込んで悩む</li>
+          </ul>
+        </div>
+
+        <div class="ba-arrow reveal">
+          <span class="pill">講座を受けると</span>
+        </div>
+
+        <div class="ba-col after reveal">
+          <span class="tag">After</span>
+          <ul>
+            <li>フライパンひとつで、しっとり仕上がる</li>
+            <li>「健康習慣」が、暮らしに無理なく溶け込む</li>
+            <li>栄養とミネラルの知識が、自分のものになる</li>
+            <li>同じ想いの仲間ができて、心が軽くなる</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         INSTRUCTOR
+    ════════════════════════════════════════ -->
+    <section class="section section-cream" id="instructor">
+      <div class="section-head reveal">
+        <div class="mark">INSTRUCTOR</div>
+        <h2 class="section-title" style="margin-top:10px">
+          講師<span class="accent">紹介</span>
+        </h2>
+      </div>
+
+      <div class="inst-card reveal">
+        <div style="text-align:center">
+          <span class="inst-ribbon">講師</span>
+        </div>
+
+        <div class="inst-photo">
+          — Nao先生のお写真が入ります —
+        </div>
+
+        <div class="inst-name">
+          <img src="naohp/new_03_ハーブ葉/02.png" alt="" />
+          Nao
+          <img src="naohp/new_03_ハーブ葉/04.png" alt="" />
+        </div>
+        <div class="inst-roman">N A O</div>
+
+        <p class="inst-bio">
+          自分と家族の健康改善をきっかけに、「食」の大切さを実感しました。<br>
+          体験から生まれた、自分の言葉で。沖縄のお母さんたちへ、やさしく届けていきます。
+        </p>
+
+        <div class="inst-creds">
+          <span class="c">ミネラルコンダクター</span>
+          <span class="c">アロマアドバイザー</span>
+          <span class="c">薬膳講師</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         INFO
+    ════════════════════════════════════════ -->
+    <section class="section section-mint" id="info">
+      <div class="section-head reveal">
+        <div class="mark">EVENT INFO</div>
+        <h2 class="section-title" style="margin-top:10px">
+          開催<span class="accent">情報</span>
+        </h2>
+      </div>
+
+      <div class="info-card reveal">
+        <div class="info-banner">
+          <span class="ribbon">開催情報</span>
+        </div>
+        <div class="info-table">
+          <div class="info-row">
+            <div class="ic"><img src="naohp/new_06_アイコン/01.png" alt="" /></div>
+            <div class="lbl">対 象</div>
+            <div class="val">子育て中のお母さん</div>
+          </div>
+          <div class="info-row">
+            <div class="ic"><img src="naohp/new_06_アイコン/02.png" alt="" /></div>
+            <div class="lbl">形 式</div>
+            <div class="val">対面（リアル開催）</div>
+          </div>
+          <div class="info-row">
+            <div class="ic"><img src="naohp/new_06_アイコン/03.png" alt="" /></div>
+            <div class="lbl">場 所</div>
+            <div class="val">沖縄県内</div>
+          </div>
+          <div class="info-row">
+            <div class="ic"><img src="naohp/new_06_アイコン/04.png" alt="" /></div>
+            <div class="lbl">日 時</div>
+            <div class="val"><span class="pill">近日公開</span></div>
+          </div>
+          <div class="info-row">
+            <div class="ic"><img src="naohp/new_06_アイコン/05.png" alt="" /></div>
+            <div class="lbl">参加費</div>
+            <div class="val"><span class="pill">近日公開</span></div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ INTRO ============ -->
-  <section class="intro-band" data-screen-label="02 Intro">
-    <div class="narrow">
-      <div class="vline"></div>
-      <h2>
-        <span class="em">ちょっと聞いておくだけ</span>で、<br/>
-        毎日の<span class="em">選択</span>が、変わるかもしれない。
-      </h2>
-      <p class="sub">
-        家族のために、自分のために。<br/>
-        むずかしい話ではなく、誰でもわかりやすく聞ける内容です。
-      </p>
-    </div>
-  </section>
-
-  <!-- ============ CONCERNS ============ -->
-  <section class="concerns" data-screen-label="03 Concerns">
-    <div class="section-head">
-      <div class="section-kicker">YOUR CONCERNS</div>
-      <h2 class="section-title">こんなこと、気になりませんか<span class="accent">？</span></h2>
-    </div>
-    <div class="concerns-image">
-      <img src="assets/concerns.png" alt="病気になる前にできることって？／家族の健康、どう守る？／情報が多すぎる時代の'本当'って？" />
-    </div>
-  </section>
-
-  <!-- ============ TURNING / CONCERNS PHOTO ============ -->
-  <section class="turning" data-screen-label="04 Turning">
-    <div class="narrow">
-      <span class="quote-mark">"</span>
-      <h2>
-        なんとなく選んでいる<br/>
-        <b>"医療"や"健康"</b>のこと。<br/><br/>
-        もしその選択が、<br/>
-        <b>未来を変える</b>としたら？
-      </h2>
-      <div class="tags" style="height: 41px; font-size: 30px">
-        <span>予防</span>
-        <span>選択</span>
-        <span>家族</span>
-        <span>情報リテラシー</span>
-        <span>未来</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ WHO IT'S FOR ============ -->
-  <section class="who" data-screen-label="05 Who">
-    <h2>すべての世代に、聞いてほしいお話です。</h2>
-    <div class="roles">
-      <span>ママ</span>・<span>パパ</span>・<span>おじいちゃん</span>・<span>おばあちゃん</span>
-    </div>
-    <p>「ちょっと気になる」だけでも大歓迎◎ 気軽にご参加ください。</p>
-  </section>
-
-  <!-- ============ EVENT DETAILS ============ -->
-  <section class="details" data-screen-label="06 Details">
-    <div class="section-head">
-      <div class="section-kicker">EVENT DETAILS</div>
-      <h2 class="section-title">開催概要</h2>
-    </div>
-    <div class="details-card">
-      <div class="corner tl"></div><div class="corner tr"></div>
-      <div class="corner bl"></div><div class="corner br"></div>
-
-      <div class="detail-row">
-        <div class="k">日時 / DATE</div>
-        <div class="v">
-          <span class="big">6月9日（火）</span>
-          <span style="margin-left:14px; font-size:24px;">11:00 — 14:00</span>
-        </div>
-      </div>
-      <div class="detail-row">
-        <div class="k">会場 / VENUE</div>
-        <div class="v">
-          <span class="big">北谷博物館 研修室</span>
-          <a href="https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E8%B0%B7%E5%8D%9A%E7%89%A9%E9%A4%A8" target="_blank" rel="noopener" class="map-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Google Mapで開く
-          </a>
-        </div>
-      </div>
-      <div class="detail-row">
-        <div class="k">講師 / SPEAKER</div>
-        <div class="v">松崎 進 <span style="font-size:14px; color:var(--ink-soft); margin-left:10px;">Susumu Matsuzaki</span></div>
-      </div>
-      <div class="detail-row">
-        <div class="k">参加費 / FEE</div>
-        <div class="v">
-          <span class="yen">¥1,000</span>
-          <span class="note">どなたでもご参加いただけます。</span>
-        </div>
-      </div>
-      <div class="detail-row">
-        <div class="k">お弁当 / LUNCH</div>
-        <div class="v">
-          <span class="yen">¥500</span>
-          <span style="font-size:14px; color:var(--ink-soft); margin-left:6px;">事前予約制・数に限りがあります</span>
-        </div>
-      </div>
-      <div class="detail-row">
-        <div class="k">懇親会 / AFTER</div>
-        <div class="v">
-          <span class="yen">¥1,500</span>
-          <span style="font-size:14px; color:var(--ink-soft); margin-left:6px;">18:00 — 21:00 ／ 自由参加・自由解散</span>
-        </div>
-      </div>
-      <div class="detail-row">
-        <div class="k">対象 / FOR</div>
-        <div class="v" style="font-size:16px;">ママ・パパ・おじいちゃんおばあちゃん世代 ／ お子様連れOK</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ APPLY (middle) ============ -->
-  <section class="apply-block tinted" data-screen-label="06b Apply mid">
-    <div class="kicker">APPLICATION</div>
-    <h3>「気になる」を、行動に。<br/>下のボタンからご予約ください。</h3>
-    <a href="https://forms.gle/ZhP5U9U6emMDtRoQ8" target="_blank" rel="noopener" class="apply-btn">
-      申し込みフォームへ
-      <span class="arrow">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-      </span>
-    </a>
-    <div class="sub">Googleフォームが開きます ／ 所要 約1分</div>
-  </section>
-
-  <!-- ============ SPEAKER ============ -->
-  <section class="speaker" data-screen-label="07 Speaker">
-    <div class="speaker-inner">
-      <div class="speaker-photo">
-        <img src="assets/matsuzaki.png" alt="松崎 進" />
-        <div class="frame"></div>
-      </div>
-      <div>
-        <div class="speaker-kicker">SPEAKER / 講師紹介</div>
-        <div class="speaker-name">
-          松崎 進
-          <span class="small">SUSUMU MATSUZAKI</span>
-        </div>
-        <div class="speaker-divider"></div>
-        <p>
-          医療の現場で多くの方の健康と向き合ってきた経験をもとに、<br/>
-          <b style="color:var(--sage-deep);">「予防」</b>と <b style="color:var(--sage-deep);">「選択の大切さ」</b>について、
-          専門用語に頼らず、誰にでも届く言葉でお話しします。
+        <p class="info-note">
+          詳細は決まり次第、こちらのページとプロフィールリンクでお知らせします。
         </p>
-        <div class="topics">
-          <span>体のしくみと予防</span>
-          <span>医療との付き合い方</span>
-          <span>食と暮らしの選択</span>
-          <span>家族で守る健康</span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FINAL CTA
+    ════════════════════════════════════════ -->
+    <section class="final">
+      <img class="hibis-l" src="naohp/02_花/06.png" alt="" />
+      <img class="hibis-r" src="naohp/02_花/02.png" alt="" />
+
+      <div class="reveal">
+        <h2>まずは気軽に、<br>参加してみませんか？</h2>
+        <p class="sub">
+          頑張りすぎなくていい。<br>
+          今日のあなたから、ゆっくり始めましょう。
+        </p>
+
+        <div class="cta-stack">
+          <button class="btn btn-primary btn-block" onclick="openModal()">
+            今すぐ申し込む
+            <span class="arr">→</span>
+          </button>
+          <button class="btn btn-secondary btn-block" onclick="openModal()">
+            詳細はプロフィールリンクから
+            <span style="font-size:12px">›</span>
+          </button>
+        </div>
+
+        <div class="quote">
+          ぬちぐすい（命の薬）は、<br>毎日の食卓にある。
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============ RECOMMEND ============ -->
-  <section class="recommend" data-screen-label="08 Recommend">
-    <div class="section-head">
-      <div class="section-kicker">FOR YOU</div>
-      <h2 class="section-title">こんな方におすすめ<span class="accent">！</span></h2>
-    </div>
-    <p class="lead">ひとつでも当てはまる方は、ぜひお越しください。</p>
-    <ul class="checklist">
-      <li>体や医療について、正しい情報を知りたい方</li>
-      <li>家族の健康を守りたい方</li>
-      <li>将来のために、今できることを知りたい方</li>
-      <li>どこに相談すればいいか、わからない方</li>
-    </ul>
-    <p class="cta-line">お気軽にご参加ください ♪</p>
-  </section>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="quote">ぬちぐすい、毎日の食卓に。</div>
+      <div>© 2026 サラダチキン講座 by Nao</div>
+    </footer>
 
-  <!-- ============ PRICING ============ -->
-  <section class="pricing" data-screen-label="09 Pricing">
-    <div class="section-head">
-      <div class="section-kicker">PRICING</div>
-      <h2 class="section-title">参加費・オプション</h2>
-    </div>
-    <div class="pricing-grid">
-      <div class="price-card featured">
-        <div class="label" style="color:var(--peach);">SEMINAR</div>
-        <div class="title">講演会 参加費</div>
-        <div class="amount">お一人様</div>
-        <div class="num">1,000<span class="yen">円</span></div>
-        <div class="desc">11:00 — 14:00 ／ 講演本編<br/>どなたでもご参加いただけます。</div>
+  </main>
+</div>
+
+<!-- ═══════════════════════════════════════
+     STICKY CTA
+════════════════════════════════════════ -->
+<button class="stickycta hidden" id="stickycta" onclick="openModal()">
+  <span class="ico">✦</span>
+  <span>講座にお申し込みする</span>
+  <span class="ico ico-r">→</span>
+</button>
+
+<!-- ═══════════════════════════════════════
+     MODAL
+════════════════════════════════════════ -->
+<div class="modal-bd" id="modal-bd" onclick="handleBackdropClick(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()" aria-label="閉じる">✕</button>
+
+    <div id="modal-form">
+      <h3>講座のお申し込み</h3>
+      <p class="sub">必要事項をご記入ください。詳細は折り返しご連絡いたします。</p>
+
+      <div class="field" id="field-name">
+        <label>お名前</label>
+        <input type="text" id="input-name" placeholder="例：ちゅらさん" />
+        <div class="err" id="err-name" style="display:none"></div>
       </div>
-      <div class="price-card">
-        <div class="label">LUNCH</div>
-        <div class="title">お弁当（予約制）</div>
-        <div class="amount">事前予約</div>
-        <div class="num">500<span class="yen">円</span></div>
-        <div class="desc">事前予約でお弁当をご用意します。<br/>※ 数に限りがあります</div>
+
+      <div class="field" id="field-email">
+        <label>メールアドレス</label>
+        <input type="email" id="input-email" placeholder="example@email.com" />
+        <div class="err" id="err-email" style="display:none"></div>
       </div>
-      <div class="price-card">
-        <div class="label">AFTER</div>
-        <div class="title">懇親会（任意）</div>
-        <div class="amount">自由参加・自由解散</div>
-        <div class="num">1,500<span class="yen">円</span></div>
-        <div class="desc">18:00 — 21:00 ／<br/>ゆるやかに繋がれる時間です♪</div>
+
+      <div class="field">
+        <label>お子さまの年齢（任意）</label>
+        <select id="input-kids">
+          <option value="">選択してください</option>
+          <option>未就学児</option>
+          <option>小学生</option>
+          <option>中学生以上</option>
+          <option>その他</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>気になっていること（任意）</label>
+        <textarea id="input-message" placeholder="例：栄養バランスが気になっています…"></textarea>
+      </div>
+
+      <button class="btn btn-primary btn-block" onclick="submitForm()" style="margin-top:8px">
+        送信する <span class="arr">→</span>
+      </button>
+    </div>
+
+    <div id="modal-thanks" style="display:none">
+      <div class="thanks">
+        <div class="check"></div>
+        <h3>お申し込みありがとうございます</h3>
+        <p class="lead" id="thanks-msg"></p>
+        <button class="btn btn-primary btn-block" onclick="closeModal()" style="margin-top:16px">閉じる</button>
       </div>
     </div>
-  </section>
+  </div>
+</div>
 
-  <!-- ============ AFTERPARTY ============ -->
-  <section class="afterparty" data-screen-label="10 After">
-    <div class="kicker">AFTER PARTY</div>
-    <h3>セミナー後、<br/>ゆるやかに繋がれる時間を。</h3>
-    <span class="small">— 自由参加・自由解散です —</span>
-  </section>
+<script>
+/* ---- scroll helper ---- */
+function scrollToId(id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 8, behavior: 'smooth' });
+}
 
-  <!-- ============ CLOSING MESSAGE ============ -->
-  <section class="closing" data-screen-label="11 Closing">
-    <div class="narrow">
-      <h2>
-        未来の自分と家族のために<br/>
-        <b>"今、知る"</b>という選択を。
-      </h2>
-    </div>
-  </section>
+/* ---- modal ---- */
+function openModal() {
+  document.getElementById('modal-form').style.display = '';
+  document.getElementById('modal-thanks').style.display = 'none';
+  document.getElementById('input-name').value = '';
+  document.getElementById('input-email').value = '';
+  document.getElementById('input-kids').value = '';
+  document.getElementById('input-message').value = '';
+  document.getElementById('field-name').classList.remove('error');
+  document.getElementById('field-email').classList.remove('error');
+  document.getElementById('err-name').style.display = 'none';
+  document.getElementById('err-email').style.display = 'none';
+  document.getElementById('modal-bd').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal() {
+  document.getElementById('modal-bd').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function handleBackdropClick(e) {
+  if (e.target === document.getElementById('modal-bd')) closeModal();
+}
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') closeModal();
+});
 
-  <!-- ============ KIDS WELCOME ============ -->
-  <section class="kids-strip" data-screen-label="12 Kids">
-    <div class="icon">
-      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="22" cy="26" r="8"/>
-        <circle cx="44" cy="22" r="6"/>
-        <path d="M8 54c0-8 6-14 14-14s14 6 14 14"/>
-        <path d="M34 54c0-6 4-10 10-10s10 4 10 10"/>
-      </svg>
-    </div>
-    <div style="text-align:left;">
-      <div class="big">お子様連れ OK！</div>
-      <div class="small">小さなお子様も、おじいちゃんおばあちゃんも、お気軽にどうぞ ♪</div>
-    </div>
-  </section>
+function submitForm() {
+  var name  = document.getElementById('input-name').value.trim();
+  var email = document.getElementById('input-email').value.trim();
+  var valid = true;
 
-  <!-- ============ CONTACT / CTA ============ -->
-  <section class="contact" data-screen-label="13 Contact">
-    <div class="kicker">APPLICATION & CONTACT</div>
-    <h2>お申し込み・お問い合わせ</h2>
+  var fn = document.getElementById('field-name');
+  var fe = document.getElementById('field-email');
+  var en = document.getElementById('err-name');
+  var ee = document.getElementById('err-email');
 
-    <a href="https://forms.gle/ZhP5U9U6emMDtRoQ8" target="_blank" rel="noopener"
-       class="apply-btn"
-       style="background:#F5EFE5; color:var(--ink); font-size:20px; padding:26px 64px; margin-bottom:36px;">
-      申し込みフォームへ
-      <span class="arrow" style="background:var(--sage-deep); color:#F5EFE5;">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-      </span>
-    </a>
+  fn.classList.remove('error'); en.style.display = 'none';
+  fe.classList.remove('error'); ee.style.display = 'none';
 
-    <p style="font-family:var(--serif); color:rgba(245,239,229,.7); letter-spacing:.2em; font-size:13px; margin-bottom:28px;">
-      — または SNS からもどうぞ —
-    </p>
+  if (!name) {
+    fn.classList.add('error');
+    en.textContent = 'お名前を入力してください';
+    en.style.display = '';
+    valid = false;
+  }
+  if (!email) {
+    fe.classList.add('error');
+    ee.textContent = 'メールアドレスを入力してください';
+    ee.style.display = '';
+    valid = false;
+  } else if (!/\S+@\S+\.\S+/.test(email)) {
+    fe.classList.add('error');
+    ee.textContent = '正しいメール形式で入力してください';
+    ee.style.display = '';
+    valid = false;
+  }
+  if (!valid) return;
 
-    <div class="cta-row">
-      <a href="#" class="cta-btn line">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63h-1.748v1.125h1.748c.346 0 .63.285.63.63 0 .349-.284.63-.63.63h-2.38c-.345 0-.63-.281-.63-.63V8.108c0-.345.285-.63.63-.63h2.38c.346 0 .63.285.63.63 0 .349-.284.63-.63.63h-1.748v1.125h1.748zm-3.875 3.006c0 .27-.174.51-.432.596-.064.022-.133.034-.199.034-.211 0-.391-.097-.51-.262l-2.443-3.331v2.962c0 .346-.282.63-.625.63-.349 0-.63-.284-.63-.63V8.108c0-.27.173-.51.431-.595.063-.022.133-.034.198-.034.196 0 .388.103.51.262l2.443 3.33V8.108c0-.345.284-.63.63-.63.345 0 .627.285.627.63v4.761zm-5.69 0c0 .346-.282.63-.631.63-.345 0-.627-.284-.627-.63V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.761zm-2.466.63h-2.38c-.345 0-.63-.284-.63-.63V8.108c0-.345.285-.63.63-.63.346 0 .628.285.628.63v4.13h1.752c.345 0 .63.282.63.628 0 .349-.282.633-.63.633M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.121.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
-        LINEでお申し込み
-      </a>
-      <a href="#" class="cta-btn ig">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-        InstagramのDM
-      </a>
-    </div>
-    <p class="sub">「ちょっと気になる」だけでも大歓迎です。お気軽にメッセージください ♪</p>
-  </section>
+  document.getElementById('modal-form').style.display = 'none';
+  document.getElementById('thanks-msg').textContent =
+    name + 'さま、お受付いたしました。\n詳細は近日、ご登録のメールアドレスへお送りいたします。';
+  document.getElementById('modal-thanks').style.display = '';
+}
 
-  <!-- ============ FOOTER ============ -->
-  <footer>
-    <div class="name">松崎 進 講演会 ／ MATSUZAKI TALK 2026.06.09</div>
-    ※ キャンセルは前日までにご連絡をお願いいたします。<br/>
-    ※ 内容は変更になる場合があります。
-  </footer>
+/* ---- sticky CTA ---- */
+var sticky = document.getElementById('stickycta');
+function updateSticky() {
+  var y = window.scrollY;
+  var doc = document.documentElement;
+  var nearBottom = (doc.scrollHeight - (y + window.innerHeight)) < 280;
+  if (y > 900 && !nearBottom) {
+    sticky.classList.remove('hidden');
+  } else {
+    sticky.classList.add('hidden');
+  }
+}
+window.addEventListener('scroll', updateSticky, { passive: true });
+updateSticky();
 
+/* ---- scroll reveal ---- */
+(function() {
+  var els = Array.from(document.querySelectorAll('.reveal'));
+  function inView(el) {
+    var r = el.getBoundingClientRect();
+    return r.top < window.innerHeight - 40 && r.bottom > 0;
+  }
+  els.forEach(function(el) {
+    if (inView(el)) { el.classList.add('in'); }
+    else { el.classList.add('pending'); }
+  });
+  var io = new IntersectionObserver(function(entries) {
+    entries.forEach(function(e) {
+      if (e.isIntersecting) {
+        e.target.classList.remove('pending');
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function(el) {
+    if (el.classList.contains('pending')) io.observe(el);
+  });
+  setTimeout(function() {
+    document.querySelectorAll('.reveal.pending').forEach(function(el) {
+      el.classList.remove('pending');
+      el.classList.add('in');
+    });
+  }, 2500);
+})();
+</script>
 </body>
 </html>
